@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T22:44:08Z",
-  "generatedAt": "2026-12-19T22:44:08Z",
+  "updatedAt": "2026-12-20T01:39:13Z",
+  "generatedAt": "2026-12-20T01:39:13Z",
   "categories": [
     {
       "id": "all",
@@ -25,6 +25,10 @@
   ],
   "sources": [
     {
+      "id": "aeroin",
+      "label": "AEROIN"
+    },
+    {
       "id": "agora-litoral",
       "label": "Agora Litoral"
     },
@@ -41,20 +45,12 @@
       "label": "Blog Gran Cursos Online"
     },
     {
-      "id": "boca-com-br",
-      "label": "boca.com.br"
-    },
-    {
       "id": "bra1-com-br",
       "label": "bra1.com.br"
     },
     {
       "id": "brasil-inovador",
       "label": "Brasil Inovador"
-    },
-    {
-      "id": "broadcast-financeiro",
-      "label": "Broadcast | Financeiro"
     },
     {
       "id": "cnn-brasil",
@@ -87,10 +83,6 @@
     {
       "id": "estad-o",
       "label": "Estadão"
-    },
-    {
-      "id": "exame",
-      "label": "Exame"
     },
     {
       "id": "finsiders-brasil",
@@ -133,28 +125,28 @@
       "label": "Investing.com Brasil - Finanças, Câmbio e Investimentos"
     },
     {
-      "id": "investnews",
-      "label": "InvestNews"
-    },
-    {
       "id": "jd1-not-cias",
       "label": "JD1 Notícias"
+    },
+    {
+      "id": "jornal-op-o",
+      "label": "Jornal Opção"
+    },
+    {
+      "id": "jornal-pagina-12",
+      "label": "Jornal Pagina 12"
     },
     {
       "id": "jornal-pt50",
       "label": "Jornal PT50"
     },
     {
+      "id": "jornal-serranossa",
+      "label": "Jornal SERRANOSSA"
+    },
+    {
       "id": "mmorpgbr",
       "label": "mmorpgbr"
-    },
-    {
-      "id": "mz-not-cia",
-      "label": "MZ Notícia"
-    },
-    {
-      "id": "neofeed",
-      "label": "NeoFeed"
     },
     {
       "id": "olhar-digital",
@@ -181,16 +173,8 @@
       "label": "Rádio Guaíba"
     },
     {
-      "id": "sopa-cultural",
-      "label": "Sopa Cultural"
-    },
-    {
       "id": "spacemoney",
       "label": "SpaceMoney"
-    },
-    {
-      "id": "suno-investimentos-inteligentes",
-      "label": "Suno - Investimentos Inteligentes"
     },
     {
       "id": "times-brasil-cnbc",
@@ -205,20 +189,20 @@
       "label": "UOL"
     },
     {
+      "id": "uol-economia",
+      "label": "UOL Economia"
+    },
+    {
       "id": "valor-econ-mico",
       "label": "Valor Econômico"
     },
     {
-      "id": "vero-not-cias",
-      "label": "Vero Notícias"
-    },
-    {
-      "id": "vg-not-cias",
-      "label": "VG Notícias"
-    },
-    {
       "id": "vietnam-vn",
       "label": "Vietnam.vn"
+    },
+    {
+      "id": "vivente-andante",
+      "label": "Vivente Andante"
     },
     {
       "id": "ltimas-not-cias",
@@ -227,11 +211,141 @@
   ],
   "items": [
     {
-      "id": "latest-eefd82d741c74c1c1b9e4b02",
-      "title": "Durigan critica política de juros do Banco Central e defende reconstrução da relação com o mercado",
-      "summary": "Atualizacao de ultima hora capturada em Times Brasil | CNBC.",
+      "id": "latest-b6a01f7fbb1ed4a981447bda",
+      "title": "SpaceNow ao vivo (19/12): Ibovespa, dólar, bolsas e cripto hoje",
+      "summary": "Atualizacao de ultima hora capturada em SpaceMoney.",
       "details": "",
       "url": "https://www.spacemoney.com.br/spacenow/spacenow-ao-vivo-19-12-2026/",
+      "source": "SpaceMoney",
+      "category": "latest",
+      "tags": [
+        "mercado",
+        "bolsa",
+        "macro"
+      ],
+      "publishedAt": "2026-12-20T01:03:00Z",
+      "updatedAt": "2026-12-20T01:03:00Z",
+      "premium": false,
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
+    },
+    {
+      "id": "latest-b0b148842b9194ee7968a4ff",
+      "title": "Unico lança Human Token para combater fraudes de identidade no setor financeiro global",
+      "summary": "Em São Paulo, a Unico anunciou em dezembro de 2026 o lançamento global do Human Token, ferramenta projetada para combater fraudes de identidade e acessos",
+      "details": "Em São Paulo, a Unico anunciou em dezembro de 2026 o lançamento global do Human Token, ferramenta projetada para combater fraudes de identidade e acessos",
+      "url": "https://brasilinovador.com.br/unico-lanca-human-token-para-combater-fraudes-de-identidade-no-setor-financeiro-global/",
+      "source": "Brasil Inovador",
+      "category": "latest",
+      "tags": [
+        "mercado",
+        "bolsa",
+        "macro"
+      ],
+      "publishedAt": "2026-12-20T00:25:05Z",
+      "updatedAt": "2026-12-20T00:25:05Z",
+      "premium": false,
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
+      "imageUrl": "https://brasilinovador.com.br/wp-content/uploads/2026/09/brasil-inovador-11.jpg"
+    },
+    {
+      "id": "macro-1ed0372d5be4c291483112bf",
+      "title": "Um ajuste fiscal pra inglês ver",
+      "summary": "Banco Central cortou a previsão de crescimento do PIB em 2027 para 0,7% e projeta inflação de 5,1%, acima do teto da meta.",
+      "details": "Banco Central cortou a previsão de crescimento do PIB em 2027 para 0,7% e projeta inflação de 5,1%, acima do teto da meta.",
+      "url": "https://serranossa.com.br/crescimento-do-pib-em-2027/",
+      "source": "Jornal Opção",
+      "category": "macro",
+      "tags": [
+        "macro",
+        "juros",
+        "inflacao"
+      ],
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "updatedAt": "2026-12-20T00:00:00Z",
+      "premium": false,
+      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
+    },
+    {
+      "id": "macro-e6069a8bde40d784a0f5e424",
+      "title": "Falta sinalização mais contundente sobre como resolver o problema fiscal, avalia investidor",
+      "summary": "O Ibovespa B3 até tentou, mas fechou mais uma vez em baixa, com uma junção de fatores externos que impediram o indicador de subir. Nesta terça-feira (15), a principal referência do mercado acionário brasileiro recuou 0,66%, aos 162.465,66 pontos. O dia começou com os investidores",
+      "details": "O Ibovespa B3 até tentou, mas fechou mais uma vez em baixa, com uma junção de fatores externos que impediram o indicador de subir. Nesta terça-feira (15), a principal referência do mercado acionário brasileiro recuou 0,66%, aos 162.465,66 pontos. O dia começou com os investidores locais repercutindo a ata de Copom, que",
+      "url": "https://guaiba.com.br/ibovespa-recua-066-puxada-por-baixa-no-mercado-global-e-dolar-fica-em-r-577/",
+      "source": "CNN Brasil",
+      "category": "macro",
+      "tags": [
+        "macro",
+        "juros",
+        "inflacao"
+      ],
+      "publishedAt": "2026-12-19T23:40:15Z",
+      "updatedAt": "2026-12-19T23:40:15Z",
+      "premium": false,
+      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
+      "imageUrl": "https://guaiba.com.br/wp-content/uploads/2026/06/Ibovespa.webp"
+    },
+    {
+      "id": "latest-780c1dedec4a8bfb252b6c1a",
+      "title": "Hauly critica adiamento de 60 dias da reforma tributária",
+      "summary": "Projeto de ajuste fiscal inclui mecanismos de contenção de despesas públicas e tributação sobre big techs e bancos",
+      "details": "Projeto de ajuste fiscal inclui mecanismos de contenção de despesas públicas e tributação sobre big techs e bancos",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/falta-sinalizacao-mais-contundente-sobre-como-resolver-o-problema-fiscal-avalia-investidor/",
+      "source": "SpaceMoney",
+      "category": "latest",
+      "tags": [
+        "mercado",
+        "bolsa",
+        "macro"
+      ],
+      "publishedAt": "2026-12-19T23:19:00Z",
+      "updatedAt": "2026-12-19T23:19:00Z",
+      "premium": false,
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
+      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-20-de-mai.-de-2026-21_23_33.png?w=1200&h=630&crop=1"
+    },
+    {
+      "id": "macro-e516c6f88a7ebaeeb09768b7",
+      "title": "Banco Central reduz pela metade a previsão de crescimento do PIB em 2027",
+      "summary": "Em 1831, a lei era pra inglês ver. Em 2026, o ajuste fiscal é para o mercado, os investidores e, sobretudo, o contribuinte brasileiro verem",
+      "details": "Em 1831, a lei era pra inglês ver. Em 2026, o ajuste fiscal é para o mercado, os investidores e, sobretudo, o contribuinte brasileiro verem",
+      "url": "https://www.jornalopcao.com.br/colunas-e-blogs/conexao/um-ajuste-fiscal-pra-ingles-ver-906729/",
+      "source": "Jornal SERRANOSSA",
+      "category": "macro",
+      "tags": [
+        "macro",
+        "juros",
+        "inflacao"
+      ],
+      "publishedAt": "2026-12-19T22:44:21Z",
+      "updatedAt": "2026-12-19T22:44:21Z",
+      "premium": false,
+      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
+      "imageUrl": "https://cdn.jornalopcao.com.br/assets/2026/11/23132938/1795440577-plenario-camara-deputados.webp"
+    },
+    {
+      "id": "latest-8c6812f4fb46738af4150db3",
+      "title": "Ibovespa recua 0,66%, puxada por baixa no mercado global, e dólar fica em R$ 5,77",
+      "summary": "Atualizacao de ultima hora capturada em Rádio Guaíba.",
+      "details": "",
+      "url": "https://www.spacemoney.com.br/politica/hauly-critica-adiamento-reforma-tributaria-60-dias/",
+      "source": "Rádio Guaíba",
+      "category": "latest",
+      "tags": [
+        "mercado",
+        "bolsa",
+        "macro"
+      ],
+      "publishedAt": "2026-12-19T22:33:03Z",
+      "updatedAt": "2026-12-19T22:33:03Z",
+      "premium": false,
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
+    },
+    {
+      "id": "latest-eefd82d741c74c1c1b9e4b02",
+      "title": "Durigan critica política de juros do Banco Central e defende reconstrução da relação com o mercado",
+      "summary": "Dario Durigan critica a política monetária do Banco Central e afirma que foram desperdiçadas oportunidades de reduzir os juros.",
+      "details": "Dario Durigan critica a política monetária do Banco Central e afirma que foram desperdiçadas oportunidades de reduzir os juros.",
+      "url": "https://timesbrasil.com.br/brasil/durigan-critica-politica-de-juros-do-banco-central-e-defende-reconstrucao-da-relacao-com-o-mercado/",
       "source": "Times Brasil | CNBC",
       "category": "latest",
       "tags": [
@@ -241,24 +355,6 @@
       ],
       "publishedAt": "2026-12-19T22:30:00Z",
       "updatedAt": "2026-12-19T22:30:00Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
-    },
-    {
-      "id": "latest-d258eb0f42fa0ce89a6f5eb1",
-      "title": "SpaceNow ao vivo (19/12): Ibovespa, dólar, bolsas e cripto hoje",
-      "summary": "Dario Durigan critica a política monetária do Banco Central e afirma que foram desperdiçadas oportunidades de reduzir os juros.",
-      "details": "Dario Durigan critica a política monetária do Banco Central e afirma que foram desperdiçadas oportunidades de reduzir os juros.",
-      "url": "https://timesbrasil.com.br/brasil/durigan-critica-politica-de-juros-do-banco-central-e-defende-reconstrucao-da-relacao-com-o-mercado/",
-      "source": "SpaceMoney",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T22:19:30Z",
-      "updatedAt": "2026-12-19T22:19:30Z",
       "premium": false,
       "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
       "imageUrl": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/04/1147cb38-coletiva-desoneracao_mcamgo_abr_04062024-6-e1786062488307.webp"
@@ -304,9 +400,9 @@
     {
       "id": "latest-2a03fe9e0be82a2448186b91",
       "title": "ECONOMIA 2027: Brasil pode enfrentar ano de crescimento fraco, inflação persistente, juros elevados e pressão sobre empresas e empregos",
-      "summary": "Projeções do Banco Central apontam desaceleração da atividade econômica. Varejo, indústria, agronegócio e pequenos negócios entram em um período de adaptação, enquanto a Reforma Tributária e as mudanças na jornada de trabalho aumentam as preocupações do setor produtivo. Matéria e",
-      "details": "Projeções do Banco Central apontam desaceleração da atividade econômica. Varejo, indústria, agronegócio e pequenos negócios entram em um período de adaptação, enquanto a Reforma Tributária e as mudanças na jornada de trabalho aumentam as preocupações do setor produtivo. Matéria especial | Portal Flagrante Brasil O sina",
-      "url": "https://portalflagrante.com.br/brasil/economia-2027-brasil-pode-enfrentar-ano-de-crescimento-fraco-inflacao-persistente-juros-elevados-e-pressao-sobre-empresas-e-empregos/",
+      "summary": "Obstáculos estruturais somam R$ 3,5 trilhões em 2025. Juros, infraestrutura e violência encarecem produção. Leia mais na Tribuna do Paraná.",
+      "details": "Obstáculos estruturais somam R$ 3,5 trilhões em 2025. Juros, infraestrutura e violência encarecem produção. Leia mais na Tribuna do Paraná.",
+      "url": "https://www.tribunapr.com.br/noticias/economia/custo-brasil-atinge-r-35-trilhoes-e-representa-275-do-pib/",
       "source": "Portal Flagrante",
       "category": "latest",
       "tags": [
@@ -318,7 +414,7 @@
       "updatedAt": "2026-12-19T21:48:49Z",
       "premium": false,
       "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
-      "imageUrl": "https://portalflagrante.com.br/wp-content/uploads/2026/12/lula-e-omar-em-2027.jpg"
+      "imageUrl": "https://www.tribunapr.com.br/wp-content/uploads/2026/06/01153212/economia-2.jpg"
     },
     {
       "id": "latest-929bc715fafa876773e92e0e",
@@ -339,29 +435,30 @@
       "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
     },
     {
-      "id": "macro-0ce469ab7ebeed34b2e417f1",
-      "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
-      "summary": "Atualizacao de macro capturada em VG Notícias.",
-      "details": "",
-      "url": "https://www.vgnoticias.com.br/cidades/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil/156753",
-      "source": "VG Notícias",
-      "category": "macro",
+      "id": "latest-c00ea7375dfba4cf3af21c7b",
+      "title": "MP cria salvaguardas para plano que tenta salvar o BRB",
+      "summary": "A suspensão do pagamento perdurará até que o processo tenha um desfecho na Câmara de Conformidade, que deverá votar sobre o caso após uma breve instrução.",
+      "details": "A suspensão do pagamento perdurará até que o processo tenha um desfecho na Câmara de Conformidade, que deverá votar sobre o caso após uma breve instrução.",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+      "source": "SpaceMoney",
+      "category": "latest",
       "tags": [
-        "macro",
-        "juros",
-        "inflacao"
+        "mercado",
+        "bolsa",
+        "macro"
       ],
-      "publishedAt": "2026-12-19T21:23:00Z",
-      "updatedAt": "2026-12-19T21:23:00Z",
+      "publishedAt": "2026-12-19T21:37:00Z",
+      "updatedAt": "2026-12-19T21:37:00Z",
       "premium": false,
-      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
+      "imageUrl": "https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg"
     },
     {
       "id": "macro-81fc2e75f92949da6a636cc1",
       "title": "Custo Brasil atinge R$ 3,5 trilhões e representa 27,5% do PIB",
-      "summary": "Obstáculos estruturais somam R$ 3,5 trilhões em 2025. Juros, infraestrutura e violência encarecem produção. Leia mais na Tribuna do Paraná.",
-      "details": "Obstáculos estruturais somam R$ 3,5 trilhões em 2025. Juros, infraestrutura e violência encarecem produção. Leia mais na Tribuna do Paraná.",
-      "url": "https://www.tribunapr.com.br/noticias/economia/custo-brasil-atinge-r-35-trilhoes-e-representa-275-do-pib/",
+      "summary": "Projeções do Banco Central apontam desaceleração da atividade econômica. Varejo, indústria, agronegócio e pequenos negócios entram em um período de adaptação, enquanto a Reforma Tributária e as mudanças na jornada de trabalho aumentam as preocupações do setor produtivo. Matéria e",
+      "details": "Projeções do Banco Central apontam desaceleração da atividade econômica. Varejo, indústria, agronegócio e pequenos negócios entram em um período de adaptação, enquanto a Reforma Tributária e as mudanças na jornada de trabalho aumentam as preocupações do setor produtivo. Matéria especial | Portal Flagrante Brasil O sina",
+      "url": "https://portalflagrante.com.br/brasil/economia-2027-brasil-pode-enfrentar-ano-de-crescimento-fraco-inflacao-persistente-juros-elevados-e-pressao-sobre-empresas-e-empregos/",
       "source": "Tribuna do Paraná",
       "category": "macro",
       "tags": [
@@ -373,14 +470,14 @@
       "updatedAt": "2026-12-19T21:07:00Z",
       "premium": false,
       "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://www.tribunapr.com.br/wp-content/uploads/2026/06/01153212/economia-2.jpg"
+      "imageUrl": "https://portalflagrante.com.br/wp-content/uploads/2026/12/lula-e-omar-em-2027.jpg"
     },
     {
       "id": "macro-7b7d86481151e93d522a12d2",
       "title": "Após queda, Custo Brasil volta a subir na gestão Lula e chega a R$ 3,5 trilhões",
-      "summary": "Custo Brasil mais alto: após recuo em anos anteriores, entraves à competitividade voltam a subir na gestão Lula e já custam R$ 3,5 trilhões.",
-      "details": "Custo Brasil mais alto: após recuo em anos anteriores, entraves à competitividade voltam a subir na gestão Lula e já custam R$ 3,5 trilhões.",
-      "url": "https://www.gazetadopovo.com.br/economia/custo-brasil-juros-violencia-pib/",
+      "summary": "Com relatos de fundadores, executivos e parceiros, o filme mostra os bastidores da empresa",
+      "details": "Com relatos de fundadores, executivos e parceiros, o filme mostra os bastidores da empresa",
+      "url": "https://noticias.r7.com/economia/xp-faz-25-anos-no-mercado-financeiro-e-lanca-documentario-com-trajetoria-de-investimentos-19122026/",
       "source": "Gazeta do Povo",
       "category": "macro",
       "tags": [
@@ -392,14 +489,14 @@
       "updatedAt": "2026-12-19T21:04:00Z",
       "premium": false,
       "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://media.gazetadopovo.com.br/2026/12/08164048/custo-brasil-juros-violencia-pib.jpg"
+      "imageUrl": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/CXGU2ISYYFEPFA4LWGL2XHMV34.png?smart=true&auth=dcc3a9113099482a1688b44931b56e01c8a6dbf51f9491b5780813b871131878&width=1200&height=630"
     },
     {
       "id": "macro-5334c930b2033fcb5311201d",
       "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-      "summary": "A suspensão do pagamento perdurará até que o processo tenha um desfecho na Câmara de Conformidade, que deverá votar sobre o caso após uma breve instrução.",
-      "details": "A suspensão do pagamento perdurará até que o processo tenha um desfecho na Câmara de Conformidade, que deverá votar sobre o caso após uma breve instrução.",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+      "summary": "Custo Brasil mais alto: após recuo em anos anteriores, entraves à competitividade voltam a subir na gestão Lula e já custam R$ 3,5 trilhões.",
+      "details": "Custo Brasil mais alto: após recuo em anos anteriores, entraves à competitividade voltam a subir na gestão Lula e já custam R$ 3,5 trilhões.",
+      "url": "https://www.gazetadopovo.com.br/economia/custo-brasil-juros-violencia-pib/",
       "source": "Agência Brasil",
       "category": "macro",
       "tags": [
@@ -411,14 +508,14 @@
       "updatedAt": "2026-12-19T20:54:00Z",
       "premium": false,
       "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg"
+      "imageUrl": "https://media.gazetadopovo.com.br/2026/12/08164048/custo-brasil-juros-violencia-pib.jpg"
     },
     {
       "id": "macro-3f3bc1ae574530700dfbc415",
       "title": "PF e BPFRON apreendem quatro mil pacotes de cigarros em Guaíra/PR — Polícia Federal",
-      "summary": "BB Seguridade dividendos: saiba como será calculado o pagamento de 2027, quando os valores serão divulgados e quem terá direito. Confira!",
-      "details": "BB Seguridade dividendos: saiba como será calculado o pagamento de 2027, quando os valores serão divulgados e quem terá direito. Confira!",
-      "url": "https://economicnewsbrasil.com.br/2026/12/19/bb-seguridade-dividendos-2027/",
+      "summary": "Diante do “desespero” que tem tomado conta das empresas, os dois meses a mais, se confirmados pelo STF, serão uma boa notícia, diz especialista",
+      "details": "Diante do “desespero” que tem tomado conta das empresas, os dois meses a mais, se confirmados pelo STF, serão uma boa notícia, diz especialista",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-maior-pode-evitar-impacto-desnecessrio-da-reforma-tributria-na-inflao-diz-eduardo-fleury.ghtml",
       "source": "Governo Federal",
       "category": "macro",
       "tags": [
@@ -430,14 +527,14 @@
       "updatedAt": "2026-12-19T20:47:31Z",
       "premium": false,
       "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://economicnewsbrasil.com.br/wp-content/uploads/2026/12/bb-seguridade-dividendos-2027.jpg"
+      "imageUrl": "https://s2-valor.glbimg.com/na5L-WSa1aDzxzcyJiMINpr1aUY=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/k/q/v2HFY6S8ABd5j47q279Q/19pol-200-especial-a12-img01.jpg"
     },
     {
       "id": "latest-4f30fb3bed85eb4ed48846cb",
       "title": "XP faz 25 anos no mercado financeiro e lança documentário com trajetória de investimentos",
-      "summary": "Na contramão do crescimento nacional de 10,5%, PIB capixaba acumula retração de 2,1% na riqueza produzida por habitante.",
-      "details": "Na contramão do crescimento nacional de 10,5%, PIB capixaba acumula retração de 2,1% na riqueza produzida por habitante.",
-      "url": "https://eshoje.com.br/economia/2026/12/es-maior-queda-do-pib/",
+      "summary": "Atualizacao de ultima hora capturada em R7.",
+      "details": "",
+      "url": "https://www.spacemoney.com.br/economia/legislacao/mp-salvaguardas-acordo-brb/",
       "source": "R7",
       "category": "latest",
       "tags": [
@@ -448,15 +545,14 @@
       "publishedAt": "2026-12-19T20:47:24Z",
       "updatedAt": "2026-12-19T20:47:24Z",
       "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
-      "imageUrl": "https://eshoje.com.br/wp-content/uploads/2026/12/PIB.png"
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
     },
     {
       "id": "macro-d85964c141f798f080082ef5",
       "title": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
-      "summary": "Com relatos de fundadores, executivos e parceiros, o filme mostra os bastidores da empresa",
-      "details": "Com relatos de fundadores, executivos e parceiros, o filme mostra os bastidores da empresa",
-      "url": "https://noticias.r7.com/economia/xp-faz-25-anos-no-mercado-financeiro-e-lanca-documentario-com-trajetoria-de-investimentos-19122026/",
+      "summary": "A carga estava sem documentação fiscal",
+      "details": "A carga estava sem documentação fiscal",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-bpfron-apreendem-quatro-mil-pacotes-de-cigarros-em-guaira-pr",
       "source": "diariodigital.com.br",
       "category": "macro",
       "tags": [
@@ -468,33 +564,14 @@
       "updatedAt": "2026-12-19T20:46:00Z",
       "premium": false,
       "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/CXGU2ISYYFEPFA4LWGL2XHMV34.png?smart=true&auth=dcc3a9113099482a1688b44931b56e01c8a6dbf51f9491b5780813b871131878&width=1200&height=630"
-    },
-    {
-      "id": "latest-5444d7e8878a1850d2eb5846",
-      "title": "Ibovespa recua 0,66%, puxada por baixa no mercado global, e dólar fica em R$ 5,77",
-      "summary": "A carga estava sem documentação fiscal",
-      "details": "A carga estava sem documentação fiscal",
-      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-bpfron-apreendem-quatro-mil-pacotes-de-cigarros-em-guaira-pr",
-      "source": "Rádio Guaíba",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T20:45:51Z",
-      "updatedAt": "2026-12-19T20:45:51Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
       "imageUrl": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-bpfron-apreendem-quatro-mil-pacotes-de-cigarros-em-guaira-pr/whatsapp-image-2026-12-19-at-17-25-21.jpeg/@@images/86b27776-b869-4901-a890-3d081cf688fb.jpeg"
     },
     {
       "id": "macro-e02e824c58d2ba743216d536",
       "title": "Prazo maior pode evitar ‘impacto desnecessário’ da reforma tributária na inflação, diz Eduardo Fleury",
-      "summary": "O Tesouro Nacional planeja repetir em 2027 a emissão de títulos em yuan, consolidando a estratégia de ampliar a presença brasileira no mercado financeiro global.",
-      "details": "O Tesouro Nacional planeja repetir em 2027 a emissão de títulos em yuan, consolidando a estratégia de ampliar a presença brasileira no mercado financeiro global.",
-      "url": "https://www.plantaobrasil.net/noticias/170197-governo-lula-prepara-nova-ofensiva-no-mercado-chines-para-diversificar-divida-externa",
+      "summary": "estimativa aponta desaceleração em todos os setores, com estagnação da indústria e retração da agropecuária. Juros elevados, endividamento, concorrência com imp",
+      "details": "estimativa aponta desaceleração em todos os setores, com estagnação da indústria e retração da agropecuária. Juros elevados, endividamento, concorrência com imp",
+      "url": "https://www.diariodigital.com.br/economia/pib-do-brasil-deve-crescer-0-5-em-2027-projeta-cni",
       "source": "Valor Econômico",
       "category": "macro",
       "tags": [
@@ -506,14 +583,33 @@
       "updatedAt": "2026-12-19T20:37:32Z",
       "premium": true,
       "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://www.plantaobrasil.net/social-photo/170197/f58a8e6da2102a242e09c6f54efcbab9c24592bbf3b273f467f151fb5011b098.jpg"
+      "imageUrl": "https://cdn.diariodigital.com.br/uploads/noticias2/2026/12/15/282xyg3xbl0k0.jpg"
+    },
+    {
+      "id": "latest-5a6b3b09bd7d946a70de352e",
+      "title": "Milho em MT: área cresce 1,12% com demanda de etanol",
+      "summary": "Finfluencers alcançam 1,5 bilhão de interações em 2026, segundo a ANBIMA, enquanto conteúdos sobre finanças pessoais registram crescimento de 164,8% nas menções.",
+      "details": "Finfluencers alcançam 1,5 bilhão de interações em 2026, segundo a ANBIMA, enquanto conteúdos sobre finanças pessoais registram crescimento de 164,8% nas menções.",
+      "url": "https://gazetamercantil.com/finfluencers-influenciadores-financeiros-engajamento-2026",
+      "source": "SpaceMoney",
+      "category": "latest",
+      "tags": [
+        "mercado",
+        "bolsa",
+        "macro"
+      ],
+      "publishedAt": "2026-12-19T20:26:00Z",
+      "updatedAt": "2026-12-19T20:26:00Z",
+      "premium": false,
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
+      "imageUrl": "https://gazetamercantil.com/wp-content/uploads/2026/12/finfluencers-influenciadores-financeiros-2026-GZT20-2020Gazeta20Mercantil.webp"
     },
     {
       "id": "latest-41b03beb06a05fc2da166ad4",
       "title": "Dividendos da BB Seguridade terão cálculo que vai além do lucro anual",
-      "summary": "O Ibovespa B3 até tentou, mas fechou mais uma vez em baixa, com uma junção de fatores externos que impediram o indicador de subir. Nesta terça-feira (15), a principal referência do mercado acionário brasileiro recuou 0,66%, aos 162.465,66 pontos. O dia começou com os investidores",
-      "details": "O Ibovespa B3 até tentou, mas fechou mais uma vez em baixa, com uma junção de fatores externos que impediram o indicador de subir. Nesta terça-feira (15), a principal referência do mercado acionário brasileiro recuou 0,66%, aos 162.465,66 pontos. O dia começou com os investidores locais repercutindo a ata de Copom, que",
-      "url": "https://guaiba.com.br/ibovespa-recua-066-puxada-por-baixa-no-mercado-global-e-dolar-fica-em-r-577/",
+      "summary": "O Tesouro Nacional planeja repetir em 2027 a emissão de títulos em yuan, consolidando a estratégia de ampliar a presença brasileira no mercado financeiro global.",
+      "details": "O Tesouro Nacional planeja repetir em 2027 a emissão de títulos em yuan, consolidando a estratégia de ampliar a presença brasileira no mercado financeiro global.",
+      "url": "https://www.plantaobrasil.net/noticias/170197-governo-lula-prepara-nova-ofensiva-no-mercado-chines-para-diversificar-divida-externa",
       "source": "Economic News Brasil",
       "category": "latest",
       "tags": [
@@ -525,14 +621,33 @@
       "updatedAt": "2026-12-19T20:23:00Z",
       "premium": false,
       "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
-      "imageUrl": "https://guaiba.com.br/wp-content/uploads/2026/06/Ibovespa.webp"
+      "imageUrl": "https://www.plantaobrasil.net/social-photo/170197/f58a8e6da2102a242e09c6f54efcbab9c24592bbf3b273f467f151fb5011b098.jpg"
+    },
+    {
+      "id": "latest-2e16405f6233231aa877c842",
+      "title": "Finfluencers: influenciadores financeiros alcançam 1,5 bilhão de interações e batem recorde de engajamento em 2026",
+      "summary": "BB Seguridade dividendos: saiba como será calculado o pagamento de 2027, quando os valores serão divulgados e quem terá direito. Confira!",
+      "details": "BB Seguridade dividendos: saiba como será calculado o pagamento de 2027, quando os valores serão divulgados e quem terá direito. Confira!",
+      "url": "https://economicnewsbrasil.com.br/2026/12/19/bb-seguridade-dividendos-2027/",
+      "source": "Gazeta Mercantil",
+      "category": "latest",
+      "tags": [
+        "mercado",
+        "bolsa",
+        "macro"
+      ],
+      "publishedAt": "2026-12-19T20:11:59Z",
+      "updatedAt": "2026-12-19T20:11:59Z",
+      "premium": false,
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
+      "imageUrl": "https://economicnewsbrasil.com.br/wp-content/uploads/2026/12/bb-seguridade-dividendos-2027.jpg"
     },
     {
       "id": "macro-f4205ef63ed439be4d0ea572",
       "title": "A elevação das expectativas de inflação desafia a política monetária",
-      "summary": "estimativa aponta desaceleração em todos os setores, com estagnação da indústria e retração da agropecuária. Juros elevados, endividamento, concorrência com imp",
-      "details": "estimativa aponta desaceleração em todos os setores, com estagnação da indústria e retração da agropecuária. Juros elevados, endividamento, concorrência com imp",
-      "url": "https://www.diariodigital.com.br/economia/pib-do-brasil-deve-crescer-0-5-em-2027-projeta-cni",
+      "summary": "Na contramão do crescimento nacional de 10,5%, PIB capixaba acumula retração de 2,1% na riqueza produzida por habitante.",
+      "details": "Na contramão do crescimento nacional de 10,5%, PIB capixaba acumula retração de 2,1% na riqueza produzida por habitante.",
+      "url": "https://eshoje.com.br/economia/2026/12/es-maior-queda-do-pib/",
       "source": "Estadão",
       "category": "macro",
       "tags": [
@@ -544,14 +659,14 @@
       "updatedAt": "2026-12-19T20:00:00Z",
       "premium": false,
       "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://cdn.diariodigital.com.br/uploads/noticias2/2026/12/15/282xyg3xbl0k0.jpg"
+      "imageUrl": "https://eshoje.com.br/wp-content/uploads/2026/12/PIB.png"
     },
     {
       "id": "macro-f9be751264f60d943e79a968",
       "title": "Espírito Santo registra a maior queda do PIB per capita do Brasil em uma década",
-      "summary": "Novo fundo será aberto e permitirá resgates em até 90 dias, com uma carteira diversificada de FIDCs; o foco da gestora é a atrair investidores com mais de R$ 1 milhão de patrimônio",
-      "details": "Novo fundo será aberto e permitirá resgates em até 90 dias, com uma carteira diversificada de FIDCs; o foco da gestora é a atrair investidores com mais de R$ 1 milhão de patrimônio",
-      "url": "https://www.estadao.com.br/em-alta/einvestidor/direto-da-faria-lima/intra-asset-lanca-fundo-de-fidcs-e-mira-multiplicar-patrimonio-por-10-ate-2027/",
+      "summary": "Apenas uma sinalização mais sólida sobre os rumos do ajuste fiscal poderia moderar a pressão, principalmente por permitir um dólar mais barato à frente, mas ela não se afigura muito provável",
+      "details": "Apenas uma sinalização mais sólida sobre os rumos do ajuste fiscal poderia moderar a pressão, principalmente por permitir um dólar mais barato à frente, mas ela não se afigura muito provável",
+      "url": "https://www.estadao.com.br/economia/alexandre-schwartsman/a-elevacao-das-expectativas-de-inflacao-desafia-a-politica-monetaria/",
       "source": "ES Hoje",
       "category": "macro",
       "tags": [
@@ -563,14 +678,14 @@
       "updatedAt": "2026-12-19T19:37:27Z",
       "premium": false,
       "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://www.estadao.com.br/resizer/v2/PGPHX4KIUZFKJJH2F5AR54LGT4.jpeg?quality=80&auth=d7663d6123b31238f75da1049ca82d5c356f0079f10b67b8c8c3c95087a79218&width=1200&height=630&smart=true"
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/GHAMPPKODVO6BCZ6WPIXUQ7AJQ.png?quality=80&auth=ab6de99cf009ca3cbcbacc5006f7e5134f73c4412b5c24b0988967cf473d67c1&width=1200&height=630&focal=1224,555"
     },
     {
       "id": "funds-c8a13cf6162d0427dc3ebc4d",
       "title": "Intra Asset lança fundo de FIDCs e mira multiplicar patrimônio por 10 até 2027",
-      "summary": "Apenas uma sinalização mais sólida sobre os rumos do ajuste fiscal poderia moderar a pressão, principalmente por permitir um dólar mais barato à frente, mas ela não se afigura muito provável",
-      "details": "Apenas uma sinalização mais sólida sobre os rumos do ajuste fiscal poderia moderar a pressão, principalmente por permitir um dólar mais barato à frente, mas ela não se afigura muito provável",
-      "url": "https://www.estadao.com.br/economia/alexandre-schwartsman/a-elevacao-das-expectativas-de-inflacao-desafia-a-politica-monetaria/",
+      "summary": "Atualizacao de fundos capturada em Estadão.",
+      "details": "",
+      "url": "https://www.spacemoney.com.br/agronegocio/area-milho-mato-grosso-etanol/",
       "source": "Estadão",
       "category": "funds",
       "tags": [
@@ -581,15 +696,14 @@
       "publishedAt": "2026-12-19T19:34:30Z",
       "updatedAt": "2026-12-19T19:34:30Z",
       "premium": false,
-      "sourceQuery": "\"fundos de investimento\" OR \"fundo imobiliario\" OR asset when:2d",
-      "imageUrl": "https://www.estadao.com.br/resizer/v2/GHAMPPKODVO6BCZ6WPIXUQ7AJQ.png?quality=80&auth=ab6de99cf009ca3cbcbacc5006f7e5134f73c4412b5c24b0988967cf473d67c1&width=1200&height=630&focal=1224,555"
+      "sourceQuery": "\"fundos de investimento\" OR \"fundo imobiliario\" OR asset when:2d"
     },
     {
-      "id": "latest-0ad6d3120d8a800c6a1f6c01",
+      "id": "latest-b4f752985c75877da0e22a77",
       "title": "Governo Lula prepara nova ofensiva no mercado chinês para diversificar dívida externa",
-      "summary": "Diante do “desespero” que tem tomado conta das empresas, os dois meses a mais, se confirmados pelo STF, serão uma boa notícia, diz especialista",
-      "details": "Diante do “desespero” que tem tomado conta das empresas, os dois meses a mais, se confirmados pelo STF, serão uma boa notícia, diz especialista",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-maior-pode-evitar-impacto-desnecessrio-da-reforma-tributria-na-inflao-diz-eduardo-fleury.ghtml",
+      "summary": "Batizada de Anby, a assistente permite cruzar dados, consultar indicadores e esclarecer dúvidas sobre investimentos",
+      "details": "Batizada de Anby, a assistente permite cruzar dados, consultar indicadores e esclarecer dúvidas sobre investimentos",
+      "url": "https://www.estadao.com.br/em-alta/einvestidor/financas-pessoais/mais-de-34-mil-fundos-de-investimento-ao-alcance-de-uma-pergunta-anbima-integra-ia-a-base-de-dados/",
       "source": "Plantão Brasil",
       "category": "latest",
       "tags": [
@@ -597,18 +711,18 @@
         "bolsa",
         "macro"
       ],
-      "publishedAt": "2026-12-19T19:18:08Z",
-      "updatedAt": "2026-12-19T19:18:08Z",
+      "publishedAt": "2026-12-19T19:32:51Z",
+      "updatedAt": "2026-12-19T19:32:51Z",
       "premium": false,
       "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d",
-      "imageUrl": "https://s2-valor.glbimg.com/na5L-WSa1aDzxzcyJiMINpr1aUY=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/k/q/v2HFY6S8ABd5j47q279Q/19pol-200-especial-a12-img01.jpg"
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/3NG56ZSKYFI6PBO5CQLCA6VXEU.jpg?quality=80&auth=9ddfc396b7e21fc7182075bd832b43dc7ef255dd11cb78eb290b237288ee615b&width=1200&height=630&smart=true"
     },
     {
       "id": "funds-a0a6d5b4846e1720af816cf8",
       "title": "Mais de 34 mil fundos de investimento ao alcance de uma pergunta: Anbima integra IA à base de dados",
-      "summary": "Batizada de Anby, a assistente permite cruzar dados, consultar indicadores e esclarecer dúvidas sobre investimentos",
-      "details": "Batizada de Anby, a assistente permite cruzar dados, consultar indicadores e esclarecer dúvidas sobre investimentos",
-      "url": "https://www.estadao.com.br/em-alta/einvestidor/financas-pessoais/mais-de-34-mil-fundos-de-investimento-ao-alcance-de-uma-pergunta-anbima-integra-ia-a-base-de-dados/",
+      "summary": "Novo fundo será aberto e permitirá resgates em até 90 dias, com uma carteira diversificada de FIDCs; o foco da gestora é a atrair investidores com mais de R$ 1 milhão de patrimônio",
+      "details": "Novo fundo será aberto e permitirá resgates em até 90 dias, com uma carteira diversificada de FIDCs; o foco da gestora é a atrair investidores com mais de R$ 1 milhão de patrimônio",
+      "url": "https://www.estadao.com.br/em-alta/einvestidor/direto-da-faria-lima/intra-asset-lanca-fundo-de-fidcs-e-mira-multiplicar-patrimonio-por-10-ate-2027/",
       "source": "Estadão",
       "category": "funds",
       "tags": [
@@ -620,14 +734,14 @@
       "updatedAt": "2026-12-19T19:14:14Z",
       "premium": false,
       "sourceQuery": "\"fundos de investimento\" OR \"fundo imobiliario\" OR asset when:2d",
-      "imageUrl": "https://www.estadao.com.br/resizer/v2/3NG56ZSKYFI6PBO5CQLCA6VXEU.jpg?quality=80&auth=9ddfc396b7e21fc7182075bd832b43dc7ef255dd11cb78eb290b237288ee615b&width=1200&height=630&smart=true"
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/PGPHX4KIUZFKJJH2F5AR54LGT4.jpeg?quality=80&auth=d7663d6123b31238f75da1049ca82d5c356f0079f10b67b8c8c3c95087a79218&width=1200&height=630&smart=true"
     },
     {
       "id": "macro-072a6a90a9c78179685f6823",
       "title": "Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta",
-      "summary": "Dario Durigan afirma que pressões empresariais e resistência da esquerda impediram um ajuste fiscal mais rápido e rigoroso.",
-      "details": "Dario Durigan afirma que pressões empresariais e resistência da esquerda impediram um ajuste fiscal mais rápido e rigoroso.",
-      "url": "https://timesbrasil.com.br/brasil/durigan-afirma-que-pressoes-empresariais-e-resistencia-da-esquerda-impediram-ajuste-fiscal-mais-rigoroso/",
+      "summary": "Atualizacao de macro capturada em InfoMoney.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ3U1VGVEQUwzX0dpY0F1OG1aSmU2dHNYRllHQldRZkZKdU9leFJSWUtPdEprWkI5Z3R6c0tIajJHZ0J1YldNRUlPdDdjUUZwVGxnbEoweDN0SnBfcjFTME5aZlQ5VENUeFJtQ3o5ZDB0WHhmdjZDNUNiZF83cE9hc3BJZlNSOUZkVUp4U3dlN081Z083V2tkdWFDZXpoS1FSczF1cdIBqgFBVV95cUxQOU5nM0hWQWxVaTNwUXBxLWtRYXdhVFA1aFlfSGJ3MDBnSE84S1owOVpadkpQdE0xdHlRcWd1RGFRZVhqVVNVZEp5Y2FZdU1MRUd0cWJzaEhMSmFjZWtFYm52b0VnbjI1M3Z4ckduR29FYkNpbm85dXZydFRraHgzbVZaOFhBSEEwS0k2NlZnLS1zVlVxdmxNUnhQcmsybXduODJwbTJUanRVUQ?oc=5",
       "source": "InfoMoney",
       "category": "macro",
       "tags": [
@@ -638,15 +752,14 @@
       "publishedAt": "2026-12-19T18:29:00Z",
       "updatedAt": "2026-12-19T18:29:00Z",
       "premium": false,
-      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/03/7d84e61b-dario-durigan-mercado-diverge-sobre-expectativas-em-relacao-ao-novo-ministro.webp"
+      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
     },
     {
       "id": "macro-8b95c787622d67314a90fc37",
       "title": "Congresso da Colômbia aprova lei fiscal insuficiente para equilibrar contas públicas",
-      "summary": "Texto aprovado prevê ajuste equivalente a 2,3% do PIB em 2027, pouco mais da metade do previsto na proposta original do governo, após resistência de parlamentares, inclusive da base aliada.",
-      "details": "Texto aprovado prevê ajuste equivalente a 2,3% do PIB em 2027, pouco mais da metade do previsto na proposta original do governo, após resistência de parlamentares, inclusive da base aliada.",
-      "url": "https://valor.globo.com/mundo/noticia/2026/12/19/congresso-da-colmbia-aprova-lei-fiscal-insuficiente-para-equilibrar-contas-pblicas.ghtml",
+      "summary": "Atualizacao de macro capturada em Valor Econômico.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDhsLTNnYmxIUGYxQkx0WFRtOEZUMTFEai1HRzBDR09EZnctQlVtVElSd1Z3bmNmSTdxLXlzVW9vUGd6c0l0dVptWW9hQUllNm9lV0k1bG9GbnFkRi1PVGdhdElXai03c3lRSTBhWGNHYWwzWHlpeUpUV05qRWw1RERLTEN6SDE3T2hOR3prOTgtZUFaeHlnSjlXZU10RDdNblB6R2VyaVY5S3BsRkYtOFo3Umo4S3hXUzVwRmRKZEZzU2IzSHRNUDBHTWotV2d2R2o00gHiAUFVX3lxTE5sRzIwbm9Ndzk4enVzdndIa0pWV2hUdm16S05QMHQycHZURHBxTFNwMUNoeXB5NXRZRnJ1bUJVT0xsNUxha0w5NEtCdTN0aldhR0pybFIzQnFCdzlPOVk2c2ExbHZiNnpDVVFhd3M4VGd4YUtXM2tMNHlXRldObFo0OHdZdEhhVnhiLUxDQ3Bpdk1NeldhNWtyVWhzLVQwXzNKY2pSWlhYMVJ0VDFxZEhPUXRYOVpVT2xwMlg0SnVRZzF6TmFtUm9RV21XLVBCcEp0Wm1fdWdUNTdVQTY5aGRwNmc?oc=5",
       "source": "Valor Econômico",
       "category": "macro",
       "tags": [
@@ -657,15 +770,14 @@
       "publishedAt": "2026-12-19T17:41:45Z",
       "updatedAt": "2026-12-19T17:41:45Z",
       "premium": true,
-      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://s2-valor.glbimg.com/wE5vScn_Qa5NLeQqVHcHl_fGSYs=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/x/5/6z0KuLR8uxphr6uCXyvA/453002184.jpg"
+      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
     },
     {
       "id": "macro-1db9da3239dc2a1645fde06e",
       "title": "Lula blinda Rouanet de ajuste do plano Moretti com sanção de lei complementar",
-      "summary": "Previsão era que incentivo sofresse redução de R$ 700 milhões",
-      "details": "Previsão era que incentivo sofresse redução de R$ 700 milhões",
-      "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/lula-blinda-rouanet-de-ajuste-do-plano-moretti-com-sancao-de-lei-complementar.shtml",
+      "summary": "Atualizacao de macro capturada em Folha de S.Paulo.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeDdXMFFibVlVUTBaRnptT3VJR1FJTS1qZDdEMzdIZlBpWFFJaHJtTkhkdGpxRGtpQ1VhcF9NV3FwWWF1YmpFY0R6ZjlCanlQUHM3TXJiRC1qekdMQV9USThvYlI0THl2X3IwNWRfNDBOdjhDeV9JWFBrMjEzZTE4NmZTa3R3ZmQwOGp2bnNZdmQwOXhKQ3NBOGdpWHRjNWJ1ZE14Nm45enFwNDJ6ejlaU0hmMldkNzV5dE1ZSU1ONkpoaURtb195Z0hNSQ?oc=5",
       "source": "Folha de S.Paulo",
       "category": "macro",
       "tags": [
@@ -676,15 +788,14 @@
       "publishedAt": "2026-12-19T17:34:00Z",
       "updatedAt": "2026-12-19T17:34:00Z",
       "premium": false,
-      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://f.i.uol.com.br/fotografia/2026/11/23/17954848506b04ecb2b63df_1795484850_3x2_rt.jpg"
+      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
     },
     {
       "id": "macro-a8d1c747d24de051cecabb21",
       "title": "Congresso da Colômbia aprova lei fiscal desidratada, insuficiente para equilibrar contas públicas Por Reuters",
-      "summary": "Concurso Receita Federal: compare os editais de 2022 e 2026, veja o que mudou nas disciplinas e nas cotas e estude com o Gran.",
-      "details": "Concurso Receita Federal: compare os editais de 2022 e 2026, veja o que mudou nas disciplinas e nas cotas e estude com o Gran.",
-      "url": "https://blog.grancursosonline.com.br/concurso-receita-federal-comparando-editais/",
+      "summary": "Atualizacao de macro capturada em Investing.com Brasil - Finanças, Câmbio e Investimentos.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOWd4Z0NPWDItdmVXZVUxd3ZkdE5XTTlOazI0aGFSbDFwc3VLX094S1hJZEtDQXBNY2FwOEFiTFBySjM4blNmTThoWTZzM1Vmck9xUnhLYldDRUdOVnhiYzk4LXZEUHNFX1VveDdRVlBETUswUnBLSEJyc1dTeExkdkxKV1Zwb0JIMWFJWmI0WmtuaEU5SS1wOXduX0dwbWg2UGtuSWhOMUMzLW5ianBBZ19tRTZudVZnazBLQVZ2cVhiVWhhUVQ1SXh1dl9jRGl1TWllUFhpQ0kyblFMMEE?oc=5",
       "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "category": "macro",
       "tags": [
@@ -695,15 +806,14 @@
       "publishedAt": "2026-12-19T17:17:00Z",
       "updatedAt": "2026-12-19T17:17:00Z",
       "premium": false,
-      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg"
+      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
     },
     {
       "id": "macro-b23501ed477d22e84d93ff04",
       "title": "Durigan afirma que pressões empresariais e resistência da esquerda impediram ajuste fiscal mais rigoroso",
       "summary": "Atualizacao de macro capturada em Times Brasil | CNBC.",
       "details": "",
-      "url": "https://mmorpgbr.com.br/em-ate-10-vezes-sem-juros-notebook-gamer-com-rtx-4050-e-core-i7-recebe-desconto-de-r-200-no-mercado-livre/",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd09IdklzRjRBc3doOUVoZGc4V2phV3dxeGRyLTFxc0lESTkwZGpQVGo4RDZ2QjBOMFBBS2JvUXJpQlp0SDgtWXh3Q1hhbUNfTXhCU0FrM0RZalBVaDRDMjFOZTdrb0hkOURwb2tEQ0Z4VXV5ckV1am1iY3N4b0JRWGZNWkZSOXRSM3dRc3JVWmtDX2NWOE1LcmhWZEgwMEE2MXFzWWd1Tm1uVDliUGU5NXdvTFFBVEdhaHhUWm05am9GNHF5a0pVUVdfN2J2LWM1b2hoSUNR?oc=5",
       "source": "Times Brasil | CNBC",
       "category": "macro",
       "tags": [
@@ -717,11 +827,65 @@
       "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
     },
     {
+      "id": "latest-c534a1fcbedfc09e619658b5",
+      "title": "Juros altos castigam o setor imobiliário, mas uma construtora é a grande aposta do Bank of America",
+      "summary": "Atualizacao de ultima hora capturada em Estadão.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQlBCdXBGMEFubjFyWXFicnExTUVKMWhVZkR6aklaV2pfVm5KMmlNSm0xT2x6YTR0VGVvWDVNbUtTQWRFOWluRk5KaGc5aW5xMUpGZGtXM2J5alRzSWhSb00xRnI4dHVRTmJIbHN6UHB5bXNySFMzTXdzZTB5SWI2aGtCaVRiMVFzcnJwZDlpbHFUbHhVcEFlOElMVVM5YWswZkRMNzVWNDZNekVwYnpIazF6YUpMZ3RlOHFIbEtxUjJMT0h6SUZUcnhGZG5kUWtEWVZuMUlvbnJKNEh5WWxmYjZubzZRbUJFYmtUOHZGZEk?oc=5",
+      "source": "Estadão",
+      "category": "latest",
+      "tags": [
+        "mercado",
+        "bolsa",
+        "macro"
+      ],
+      "publishedAt": "2026-12-19T17:09:04Z",
+      "updatedAt": "2026-12-19T17:09:04Z",
+      "premium": false,
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
+    },
+    {
+      "id": "latest-f8a6805c3ca043186ddb6ae2",
+      "title": "Cenário de estagflação em 2027 ganha força com desaceleração das atividades e inflação pressionada",
+      "summary": "Atualizacao de ultima hora capturada em Jornal Pagina 12.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLVJQVmdPUmpITF9QT29fR3BvODRIWkNCWF9NckFXVzRKdG9DdDk1TDZPXzV4cjljYmkyZkFOS1NiT2JURjFwYzlmc2pmZzhMYlVqVEFDbzl6dkRkYWowaEJoaTNXOG0waTNQV1ZoS3RpamIxUXdNRS1DdEdGWUl2S3Z5NDVZV1dwcFRUNUlSR3dnNVpaNGVhSUp4VHYxZmUydDRMR1ZNOFdXbFE0OHVXNnlHQjI2UVEyNmt3N2xvZnFnUE1VZFdrNVpFcGxBMGFDdFYzWEJCYzFEdUZUM2gzV1NkTWpjcW14YWhyLXB5dVQ?oc=5",
+      "source": "Jornal Pagina 12",
+      "category": "latest",
+      "tags": [
+        "mercado",
+        "bolsa",
+        "macro"
+      ],
+      "publishedAt": "2026-12-19T17:00:30Z",
+      "updatedAt": "2026-12-19T17:00:30Z",
+      "premium": false,
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
+    },
+    {
+      "id": "funds-fd3167549db70ade0c62ec0a",
+      "title": "Diem Thuy se empenha em atingir a meta de desembolsar fundos de investimento público.",
+      "summary": "Atualizacao de fundos capturada em Vietnam.vn.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0xRNGxlXy1PU1lTOU1vamZmaXM5TmY0MS1fYzJKVE1YSFkzcjVaT3dhTjlBbmRZSWk1NnVvOFBQTERKNlFfX2UtUGlmM2JUZW5tQ3d5elEtQV9zTXk3cFRDR2ZtenNfVE1IckVPTTNicjV3M19ncHFURHFmaFpLWDZzdDA?oc=5",
+      "source": "Vietnam.vn",
+      "category": "funds",
+      "tags": [
+        "fundos",
+        "asset",
+        "fiis"
+      ],
+      "publishedAt": "2026-12-19T16:40:57Z",
+      "updatedAt": "2026-12-19T16:40:57Z",
+      "premium": false,
+      "sourceQuery": "\"fundos de investimento\" OR \"fundo imobiliario\" OR asset when:2d"
+    },
+    {
       "id": "macro-5e77a2cea91763fbbfd6f932",
       "title": "Concurso Receita Federal 2026: o que mudou em relação a 2022?",
-      "summary": "Texto prevê ajuste de 2,3% do PIB em 2027, ante 4% no projeto original; especialistas dizem que é insuficiente para conter a dívida",
-      "details": "Texto prevê ajuste de 2,3% do PIB em 2027, ante 4% no projeto original; especialistas dizem que é insuficiente para conter a dívida",
-      "url": "https://www.infomoney.com.br/mundo/congresso-da-colombia-aprova-lei-fiscal-desidratada-e-insuficiente/",
+      "summary": "Atualizacao de macro capturada em Blog Gran Cursos Online.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmx1cGlrRUlvenhKYXZJYkE3cUM4aTMyWTI2WmhRV0pQVnI4R1g2NmI4Q05fXzVmVXBuQnZyRWdOdGtiV2VHUEVXejVtTVVad1FGV3RnZEdxVkxpZzBaSWx2b05RblVZTDBiX2FCSlJFRUN4QmMxcFVCZFZCUzNwcG1xVzJ0R1ZF?oc=5",
       "source": "Blog Gran Cursos Online",
       "category": "macro",
       "tags": [
@@ -732,15 +896,14 @@
       "publishedAt": "2026-12-19T16:30:26Z",
       "updatedAt": "2026-12-19T16:30:26Z",
       "premium": false,
-      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/03/bandeira-da-colombia-alexandre-cerqueira-pixabay.jpg"
+      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
     },
     {
       "id": "latest-fe1b55ab91c9c7b7449ffafa",
       "title": "Em até 10 vezes sem juros, Notebook Gamer com RTX 4050 e Core i7 recebe desconto de R$ 200 no Mercado Livre",
       "summary": "Atualizacao de ultima hora capturada em mmorpgbr.",
       "details": "",
-      "url": "https://br.investing.com/news/forex-news/congresso-da-colombia-aprova-lei-fiscal-desidratada-insuficiente-para-equilibrar-contas-publicas-2158189",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUN0V296Y1JYTEFBMG9EanBhNG14ZDdnbUdyeDhkTGhvVm1CXzZqb1ZneHJ6Q3ExaFhyYmx2aFRLWGQ2VGVkMk1udFVNWFlMWXZ0WHFHXzF5N0VteTM3ZDU1SDJFak16TVlQLXN6Wk9Ydl93OUtYcUEybzJrWW1nSlVpMG9uZjRKTjkyWlFPc1NKNjlWYlZkVWNoODF3Y2VFTG5iX0o1dXY4aVFSRlJWeHQ4TVFSWlhPb2JvRURWblhDdXZhckQ2cG9R?oc=5",
       "source": "mmorpgbr",
       "category": "latest",
       "tags": [
@@ -772,56 +935,38 @@
       "sourceQuery": "empresas brasileiras OR balanco OR guidance OR fusao when:2d"
     },
     {
-      "id": "macro-060f01d77904fa544f528ba8",
-      "title": "Banco Central prevê inflação elevada em 2027, mas projeta controle em 2028",
-      "summary": "Atualizacao de macro capturada em Vero Notícias.",
+      "id": "latest-36f7d8957dae2ca1ef02af4d",
+      "title": "Onde os aluguéis por temporada se concentram no mundo",
+      "summary": "Atualizacao de ultima hora capturada em SpaceMoney.",
       "details": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGlQbmdHZ3g3ZU9hSWhLMVpRMmE3WDZCLWpFamkxWjA1SkUxMHdrb2RJZFhGUGFIbk1PWlc0TV9SbnZaVi1IUFBJUmFRMUl6X2l2V1ZRY19Ic1JXc0FaM1M4RVVQRVhqcnkxalk2RV85N3QxQjhMTDR0U1JYa0VNcU4xODk3dW5CR3JUSjcxaFNiRVpxYnptNTUzQ0ZwMGNJNnF4NlpPQkZEYVJZ?oc=5",
-      "source": "Vero Notícias",
-      "category": "macro",
-      "tags": [
-        "macro",
-        "juros",
-        "inflacao"
-      ],
-      "publishedAt": "2026-12-19T15:15:00Z",
-      "updatedAt": "2026-12-19T15:15:00Z",
-      "premium": false,
-      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
-    },
-    {
-      "id": "macro-4d80c4cbe2c1f4a8e5f4220b",
-      "title": "Pacote fiscal deve melhorar resultado primário em R$ 21,6 bi, diz IFI",
-      "summary": "Atualizacao de macro capturada em Exame.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTZKZzNxWkZwNF9SakRoVVlib3Npa24zVFFRNVZSMHRDZFFlNFllelluU2lTQW5fT2tqNEF0WERKX2pVNFBBeUNsVlNvbzV3MXl2WWM0YVNVX2FRbkpzRk5oVHQzaGlUcU1IRjVxSlBUY2F3VVE5ZkFuU0lzQ1JjcXQ1WTYyZ1FRLTMxVmJqazROeTFDUlkxZ05B?oc=5",
-      "source": "Exame",
-      "category": "macro",
-      "tags": [
-        "macro",
-        "juros",
-        "inflacao"
-      ],
-      "publishedAt": "2026-12-19T15:12:55Z",
-      "updatedAt": "2026-12-19T15:12:55Z",
-      "premium": false,
-      "sourceQuery": "inflacao OR fiscal OR selic OR fed OR pib when:2d"
-    },
-    {
-      "id": "latest-abf013ea0b1cc9c084c1b3d7",
-      "title": "Choques pressionam inflação e tiram espaço para corte dos juros pelo BC, diz Porto",
-      "summary": "Atualizacao de ultima hora capturada em CNN Brasil.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdDRyWGNqZUIwdE0zMWFZdm1qWDRQa25KakFNNEdsS1didWtaamZpWk1OdTZBdUI1M09HRk9ZcmV1eHR3OGFrcjl2eHFCa05fY2pUOFZZV2tvUERiU3JIVnc5VE04ZXpTTzVuTDJZS1pnYU44UmE3WG5aTUVtS0FGMUtlTnVaNlRsMVMwS1J4RzllUktFaWJHOWVtNUMyOXpNXzVKcEplSERMUVBCcWYtWmk4OHF4Yk9SOEtwamJHT2tVQnhzY1RpTkxzRlJuQk81SDNvTTRCVQ?oc=5",
-      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HWEhYZGw5NGRLWTRrWl9lOGJGb0swUVVlVmR6RmtOQVV3MjM0WUxWTWM5NmtEV3AzaGRYc3lIWGtjYTVUbC1wMVhHejBwejdLUzV3cFEzWGZMaDhiX2tzQkhYek9UR3hSMlpMR1ln?oc=5",
+      "source": "SpaceMoney",
       "category": "latest",
       "tags": [
         "mercado",
         "bolsa",
         "macro"
       ],
-      "publishedAt": "2026-12-19T15:10:03Z",
-      "updatedAt": "2026-12-19T15:10:03Z",
+      "publishedAt": "2026-12-19T15:51:00Z",
+      "updatedAt": "2026-12-19T15:51:00Z",
+      "premium": false,
+      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
+    },
+    {
+      "id": "latest-b91326a0b7d754c531edcc65",
+      "title": "Juros altos faz Azul adiar nova captação de recursos via Fundo Nacional de Aviação Civil",
+      "summary": "Atualizacao de ultima hora capturada em AEROIN.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMlNBSFFqOEU4M3Q1WVZGVlFya21Id0tfOFhtMmhwSkZSaTBsbkh5OXlhaGtFQkZoNzctQjJoWHNpaVExWWlOdERTd1lYZUVnVFktT0RWZW9IU09YT0RLbHpjUExJN2NfWUNuYXdrcXpOMjdCaWpHbzhkd1lMb1lfQTA1SzBjNW1abmFFQVBIZTNxWWdDOF9WTW1MeGhwdWZNWnp4V1VudThMZUl20gGsAUFVX3lxTE4yU0FIUWo4RTgzdDVZVkZWUXJrbUh3S184WG0yaHBKRlJpMGxuSHk5eWFoa0VCRmg3Ny1CMmhYc2lpUTFZaU50RFN3WVhlRWdUWS1PRFZlb0hTT1hPREtsemNQTEk3Y19ZQ25hd2txek4yN0JpakdvOGR3WUxvWV9BMDVLMGM1bVpuYUVBUEhlM3FZZ0M4X1ZNbUx4aHB1Zk1aenhXVW51OExlSXY?oc=5",
+      "source": "AEROIN",
+      "category": "latest",
+      "tags": [
+        "mercado",
+        "bolsa",
+        "macro"
+      ],
+      "publishedAt": "2026-12-19T15:34:02Z",
+      "updatedAt": "2026-12-19T15:34:02Z",
       "premium": false,
       "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
     },
@@ -844,78 +989,6 @@
       "sourceQuery": "empresas brasileiras OR balanco OR guidance OR fusao when:2d"
     },
     {
-      "id": "latest-a47eb49f6d952f72eb86a210",
-      "title": "Inovação contínua em treinamento e pesquisa no setor bancário e financeiro.",
-      "summary": "Atualizacao de ultima hora capturada em Vietnam.vn.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDlHUDlwa0lCSU9wVEd5dEE4NEo4OEdSS1FyUnp5MnJKX3RIY2NveGZaY2JYTTVKbGs0N2VaeUlQQm9NdnpHOVEySkVlVUtNaDdVaVEyQ2RZek91YXQtMEtUWE1IUHU1djFNc1NDTEV4WUtYU2xhRUZKNkhzbUlXeVpMejYzODUwR0NwUERsc3NIUm9IOVBCQw?oc=5",
-      "source": "Vietnam.vn",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T14:06:44Z",
-      "updatedAt": "2026-12-19T14:06:44Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
-    },
-    {
-      "id": "latest-e07b3e0434a50ae111494018",
-      "title": "Qualidade de dados define eficiência no mercado de investir",
-      "summary": "Atualizacao de ultima hora capturada em SpaceMoney.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGZweUlacW5rTGNSZGZWdEVET3NVOUJlZXVkeElBVFN6M1ZHTHhVMkpnZWFObkRSMmE3MDlwM0k2VWJCcnhTdXhINTVwaUpzd2NiNkxVUTZNRmtkU0xrcFVBamRzUWxRYkFsMVdsVUtvclM2TkEzbk56cURhY19CanpVQ3pNZVFnVWo0X21ubVBac3JJWUE?oc=5",
-      "source": "SpaceMoney",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T13:33:00Z",
-      "updatedAt": "2026-12-19T13:33:00Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
-    },
-    {
-      "id": "latest-d351273cedf6cce3bfbe9c3d",
-      "title": "Selic em 2027: o que dizem as projeções do mercado",
-      "summary": "Atualizacao de ultima hora capturada em Suno - Investimentos Inteligentes.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuNVcyU2p1bkdiT2dWalBDWWtHYk00VUhtR0E2WGNkVndBdW1TYU1wN0l5eHEyZ3puNWNRRHRZeDdmZmNTUzBLNzFhV3EwdGRPeEs2WVNldGZaTktlLUpUUnpyeV9adUdZSGU1REZBaGFiczDSAXhBVV95cUxQYWFuWjdGS1pZd28ybGs3Sm1jY3pHcnVqOFJRTzlBLWI2WHdKT2Q4ZzV2SGQ0b0V5d1hLM1FwcjJWR2JpcGdZY0tGemxPNFVucmpaN21qTW4yMTk5dGZMRWNyQ3MwY2dibUZmaFlWMFhfZ3BLSjJON0k?oc=5",
-      "source": "Suno - Investimentos Inteligentes",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T13:00:18Z",
-      "updatedAt": "2026-12-19T13:00:18Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
-    },
-    {
-      "id": "latest-08e8b1749ebc0d65a52bc42d",
-      "title": "Cotação do dólar: moeda fechou a R$ 5,6592 na sexta-feira, com queda de 0,31%",
-      "summary": "Atualizacao de ultima hora capturada em boca.com.br.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMWNNNHZRc3hja3ZwNV9jRnJ0MTBLRGNoaEZhejBYZkhYbFBmUUxFZHA3eUtwZFNDbFRvbEYyS2FISFAzNDBobzk0NV8xYzVXS1VxT1MwaWoxUlozc0VyekFzVGtrSHBhVzFiMjROM0NrVWI0Rm9Icjl5YTY2Rmc2UE53?oc=5",
-      "source": "boca.com.br",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T12:32:04Z",
-      "updatedAt": "2026-12-19T12:32:04Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
-    },
-    {
       "id": "funds-a3425ee8e39f5b133c40082b",
       "title": "Ca Mau acelera o processo e elimina os entraves na distribuição de fundos de investimento público.",
       "summary": "Atualizacao de fundos capturada em Vietnam.vn.",
@@ -932,78 +1005,6 @@
       "updatedAt": "2026-12-19T12:22:35Z",
       "premium": false,
       "sourceQuery": "\"fundos de investimento\" OR \"fundo imobiliario\" OR asset when:2d"
-    },
-    {
-      "id": "latest-dbca46d136cd6c0c34309afd",
-      "title": "Dólar a R$ 6? Mercado prevê cenário de incertezas para 2027",
-      "summary": "Atualizacao de ultima hora capturada em MZ Notícia.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelJMWjNuYUpnZXBFMkRMcjRzZWZTUWVBaDZwNWk3LUVVbk5nM1ZNdjB2enZscGtlUEZUMllSbjZQcGpUQktFelBUcHp6c3RkNnFqZndJV0g2bmRVNXVzc0R4ZWxNQkhwN2x2VVl4Vm9uN3VHMHdfaHZZVHYxLXlvNFp5NVh1Rmd4MHhF?oc=5",
-      "source": "MZ Notícia",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T12:06:07Z",
-      "updatedAt": "2026-12-19T12:06:07Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
-    },
-    {
-      "id": "latest-8d90ff660e7327a22fc68caa",
-      "title": "Emissões caem 46,2% em novembro, aponta Anbima",
-      "summary": "Atualizacao de ultima hora capturada em SpaceMoney.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV2xuUDV2OUQ1eXk4YXdxa25RbkV4Ty15ZWo4N2gtcEM5dnIyV01KSlRFb2FzQzlEZUdwTWh6LWNNRHNYU3FwZExtZWh1VFNGVTRRQUlKblFBbUs2aFBsdnR2TjAtNEs3U1JTQ2hFQXpRT2ZZTDMwSjNJMzJIa3F4dnM3WGNvdw?oc=5",
-      "source": "SpaceMoney",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T11:58:00Z",
-      "updatedAt": "2026-12-19T11:58:00Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
-    },
-    {
-      "id": "latest-53b64f77dd07b5ddc4fbfe59",
-      "title": "Incertezas derrubam emissões no mercado de capitais em novembro",
-      "summary": "Atualizacao de ultima hora capturada em InvestNews.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkE3cUF3M0owSmFMVGt0VTl4ZXdSamMyakxId3FIb0ZKSGEtaE9mQjJiaG1sYzlNQzZSQWtNVkFNVFEtaFZYTEdsckowd1R0Y3RlR2otT2ZrRlM4ZFh6aVBNOExQT1pkSTFaZnI1ZnVTMVpleWJRbUpzaGFodjViU3ZuT3cwZHZEYmN6NWlDNUlQSnhhbXUzVVRaMDRLN24yekF2SnBMVdIBrAFBVV95cUxPbkVmTGVRakJxYmhiN1RkZHRmSUVSMjdQd0RvVUtMZzZpVVphNTZoVVY4Y0hmeXBXazEtTWM5bmllV21seGdlRVR0S0NwRk9SdEw2Q2FWZlRyUXEwQmE2bWNySVdaRWNGSEJiNHA5b01uQThuVTlZYVRDb29xekphMGFwd2dzOFdHdEw0US1wWXB1c1EyNXZKdEx4THE0OFE1aGRZT3VxUVQ1WEF6?oc=5",
-      "source": "InvestNews",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T11:36:36Z",
-      "updatedAt": "2026-12-19T11:36:36Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
-    },
-    {
-      "id": "latest-14b11c0b6ef937ccf5878ffc",
-      "title": "Ganhar é fácil",
-      "summary": "Atualizacao de ultima hora capturada em Broadcast | Financeiro.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LZmNxcGthbFRpSmdCSTdoZHJTazktaVpCWTdGTndITTk1QnlwUHBMWlBNUmNWbUQ4aE42N3BsUU1teXBuUkFUeU8zajdMenNUdzhpV3JtYw?oc=5",
-      "source": "Broadcast | Financeiro",
-      "category": "latest",
-      "tags": [
-        "mercado",
-        "bolsa",
-        "macro"
-      ],
-      "publishedAt": "2026-12-19T11:28:00Z",
-      "updatedAt": "2026-12-19T11:28:00Z",
-      "premium": false,
-      "sourceQuery": "mercado financeiro OR ibovespa OR dolar OR juros when:1d"
     },
     {
       "id": "funds-56aab9a21c3a16b860eaab03",
@@ -1276,6 +1277,24 @@
       "sourceQuery": "empresas brasileiras OR balanco OR guidance OR fusao when:2d"
     },
     {
+      "id": "funds-a043977e1efea43a9bb825db",
+      "title": "Ministério prevê novo ciclo de leilões de rodovias e ferrovias em 2027",
+      "summary": "Atualizacao de fundos capturada em UOL Economia.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTUNZNXBvVk5XSllpei1zRm9kZ3hnV1Utc0RnOW0xa2plSVVPeUJSWHRnSjRlZDBmR2FHM05UemlaVDUyWTZ0c1JHY0hFMUtBU2hiZ0lsT0xweWxqZXVwaTZQaWJTbmcwU1loWEZWVEUxdmQxQUVPeGVEWWpaWUQ5THBIUFJVeUhCanNIcVdWMFlwak8zTnlwMDJaRndkN2dhX2RKb2Z2WDNWN3JVZzB0WXllMkdRRjdsbVFYdFhBZndMbHl6bk1FT3FYeGstdUtmcHlCNUU0alltbWJaMUVTNVEyNU1zVEpRX3dlWQ?oc=5",
+      "source": "UOL Economia",
+      "category": "funds",
+      "tags": [
+        "fundos",
+        "asset",
+        "fiis"
+      ],
+      "publishedAt": "2026-12-18T18:53:00Z",
+      "updatedAt": "2026-12-18T18:53:00Z",
+      "premium": false,
+      "sourceQuery": "\"fundos de investimento\" OR \"fundo imobiliario\" OR asset when:2d"
+    },
+    {
       "id": "companies-80de5038c6aad1853c1412a4",
       "title": "Maioria das empresas ainda trata a reforma tributária como aposta, alerta especialista",
       "summary": "Atualizacao de empresas capturada em bra1.com.br.",
@@ -1290,6 +1309,24 @@
       ],
       "publishedAt": "2026-12-18T18:30:35Z",
       "updatedAt": "2026-12-18T18:30:35Z",
+      "premium": false,
+      "sourceQuery": "empresas brasileiras OR balanco OR guidance OR fusao when:2d"
+    },
+    {
+      "id": "companies-a79aa4062c7f643018c98dca",
+      "title": "Assespro busca ampliar conexões entre empresas brasileiras de tecnologia e o Vale do Silício",
+      "summary": "Atualizacao de empresas capturada em Vivente Andante.",
+      "details": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VbEI4TVpMc3p4cXZ1TVo2VFVTbDdlMWxiNkdNdkFZZGFnV0VVSHpQME1JV1lNMXdSLW9BSHRla0hRdkEtdnFkVUNoY21Vdm5lOXdWc2JXSXMwWTNEMkhOM3JHZ2M4WlJzb2tpVC1GTk1HdDRLamxVSWR2clk?oc=5",
+      "source": "Vivente Andante",
+      "category": "companies",
+      "tags": [
+        "empresas",
+        "resultados",
+        "m&a"
+      ],
+      "publishedAt": "2026-12-18T18:19:26Z",
+      "updatedAt": "2026-12-18T18:19:26Z",
       "premium": false,
       "sourceQuery": "empresas brasileiras OR balanco OR guidance OR fusao when:2d"
     },
@@ -1344,60 +1381,6 @@
       ],
       "publishedAt": "2026-12-18T17:39:30Z",
       "updatedAt": "2026-12-18T17:39:30Z",
-      "premium": false,
-      "sourceQuery": "empresas brasileiras OR balanco OR guidance OR fusao when:2d"
-    },
-    {
-      "id": "companies-9205ad3a457d078d22729388",
-      "title": "Morgan Stanley vê ações brasileiras como 'gelo derretendo' em 2027",
-      "summary": "Atualizacao de empresas capturada em Exame.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFZnLVkwUF83ZzJlNFpvZmxuanRUcFc0XzBPem85U3o5OWtuYnppRUE5alBoUG0zUmR0cGNSWGJfS3dKR2N0NHZ0X1luZ05YUU40cjUxQ25PQ1Z6a2tudU5Vanc1d2t5MWR5aG1LV0JTQ1NZMXJtejlmT01aUjJHVkxxdFpHQjBBNy1PMVBjV1hXajBUcUVUVUV4N1N0Wnhp?oc=5",
-      "source": "Exame",
-      "category": "companies",
-      "tags": [
-        "empresas",
-        "resultados",
-        "m&a"
-      ],
-      "publishedAt": "2026-12-18T17:18:36Z",
-      "updatedAt": "2026-12-18T17:18:36Z",
-      "premium": false,
-      "sourceQuery": "empresas brasileiras OR balanco OR guidance OR fusao when:2d"
-    },
-    {
-      "id": "companies-ab59102c030c37cff328aebf",
-      "title": "Assespro busca ampliar conexões entre empresas brasileiras de tecnologia e o Vale do Silício",
-      "summary": "Atualizacao de empresas capturada em Sopa Cultural.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGlOTDMzUldsRGxfdThoaUNqMGhKaUlQc2NaZDZkMGUyTmtGSXl2QXU2cm8tSEg0RllMTTF1d2s4MUdEQjRGc0FQV2xRUzBVT056QUt4eVBhLUNHMHBOTkd6SmdWeGQxazMwZlJYbHU4V0ZDQjdHVmhKSnJPT3Iwei1JOGFheF9tdXdzSGtYeHpac202clV2RDI5RWh6Z28zX0p4dEZ3cWhibU9LSW94VjFqSzRIa2pOaGc?oc=5",
-      "source": "Sopa Cultural",
-      "category": "companies",
-      "tags": [
-        "empresas",
-        "resultados",
-        "m&a"
-      ],
-      "publishedAt": "2026-12-18T17:05:49Z",
-      "updatedAt": "2026-12-18T17:05:49Z",
-      "premium": false,
-      "sourceQuery": "empresas brasileiras OR balanco OR guidance OR fusao when:2d"
-    },
-    {
-      "id": "companies-f893049776411fa401dda678",
-      "title": "As empresas brasileiras estão perdendo fôlego para carregar suas dívidas",
-      "summary": "Atualizacao de empresas capturada em NeoFeed.",
-      "details": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRUdlZjBPaVU3YmRmMnoyOFlHOFBTYU1FRk84S0ZoN29qMnJXaDg2SnZPMVdlZ3FGRlRveGtrSG9LQUVIMzNaVWZsNl9nSGREYk1zTkZpc3A0S3d5aDNoUWgzdC1YbWxvNm5uWjhETnhuOHlzM1pLWWN6bXRYYmJ0a2FpU0YzWEVTdzI1bW1KM0U5NWJ2dUdNYU5PUlU4bHNkZGhlUjZCLV8?oc=5",
-      "source": "NeoFeed",
-      "category": "companies",
-      "tags": [
-        "empresas",
-        "resultados",
-        "m&a"
-      ],
-      "publishedAt": "2026-12-18T15:40:00Z",
-      "updatedAt": "2026-12-18T15:40:00Z",
       "premium": false,
       "sourceQuery": "empresas brasileiras OR balanco OR guidance OR fusao when:2d"
     }
